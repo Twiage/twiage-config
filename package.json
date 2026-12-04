@@ -1,6 +1,6 @@
 {
-  "name": "twiage-config",
-  "version": "0.1.0",
+  "name": "@twiage/config",
+  "version": "0.2.0",
   "description": "Common configuration library for Twiage JS projects allow hierarchical configuration with files, environment variables and command-line arguments.",
   "main": "index.js",
   "scripts": {
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github.com:Twiage/twiage-config.git"
+    "url": "https://github.com/Twiage/twiage-config.git"
   },
   "dependencies": {
     "glob": "^13.0.6",
@@ -24,5 +24,8 @@
     "name": "Twiage",
     "email": "itrole@twiagemed.com"
   },
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }
